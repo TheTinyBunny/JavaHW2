@@ -1,13 +1,32 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
-
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+    MyLinkedList<String> list =  new MyLinkedList<>();
+    list.addFirst("Hello");
+    list.addFirst("Hello");
+    list.addLast("World");
+    list.addLast("World");
+    System.out.println(list.asString());
+    System.out.println(list.size());
+    System.out.println(list.get(2));
+    list.set(2,"SET");
+    System.out.println(list.asString());
+    MyLinkedList<String> list2 =  new MyLinkedList<>();
+    list2.addFirst("Hello");
+    list2.removeFirst();
+    System.out.println(list2.asString());
+    System.out.println("list2.size() = " + list2.size());
+    MyLinkedList<String> list3 =  new MyLinkedList<>();
+    list3.addLast("World");
+    list3.addLast("World");
+    list3.addLast("World");
+    list3.addLast("World");
+    System.out.println(list3.asString());
+    list3.removeLast();
+    System.out.println(list3.asString());
+    for (int i = 0; i < list3.size(); i++) {
+        System.out.println(list3.get(i));
     }
+
+
 }
